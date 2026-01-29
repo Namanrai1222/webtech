@@ -1,0 +1,66 @@
+<html>
+    <head>
+        <title> Calculator </title>
+    </head>
+    <body>
+        <h2>Simple Calculator</h2>
+        
+        <form name="calculator">
+            <table border="2">
+                <tr>
+                    <td colspan="4">
+                        <input type="text" name="display" id="display" size="25" readonly>
+                    </td>
+                </tr>
+                <tr>
+                    <td><input type="button" value="7" onclick="addToDisplay('7')"></td>
+                    <td><input type="button" value="8" onclick="addToDisplay('8')"></td>
+                    <td><input type="button" value="9" onclick="addToDisplay('9')"></td>
+                    <td><input type="button" value="/" onclick="addToDisplay('/')"></td>
+                </tr>
+                <tr>
+                    <td><input type="button" value="4" onclick="addToDisplay('4')"></td>
+                    <td><input type="button" value="5" onclick="addToDisplay('5')"></td>
+                    <td><input type="button" value="6" onclick="addToDisplay('6')"></td>
+                    <td><input type="button" value="*" onclick="addToDisplay('*')"></td>
+                </tr>
+                <tr>
+                    <td><input type="button" value="1" onclick="addToDisplay('1')"></td>
+                    <td><input type="button" value="2" onclick="addToDisplay('2')"></td>
+                    <td><input type="button" value="3" onclick="addToDisplay('3')"></td>
+                    <td><input type="button" value="-" onclick="addToDisplay('-')"></td>
+                </tr>
+                <tr>
+                    <td><input type="button" value="0" onclick="addToDisplay('0')"></td>
+                    <td><input type="button" value="." onclick="addToDisplay('.')"></td>
+                    <td><input type="button" value="=" onclick="calculate()"></td>
+                    <td><input type="button" value="+" onclick="addToDisplay('+')"></td>
+                </tr>
+                <tr>
+                    <td colspan="4">
+                        <input type="button" value="Clear" onclick="clearDisplay()">
+                    </td>
+                </tr>
+            </table>
+        </form>
+
+        <script>
+            function addToDisplay(value) {
+                document.calculator.display.value += value;
+            }
+
+            function calculate() {
+                try {
+                    var result = eval(document.calculator.display.value);
+                    document.calculator.display.value = result;
+                } catch (error) {
+                    document.calculator.display.value = "Error";
+                }
+            }
+
+            function clearDisplay() {
+                document.calculator.display.value = "";
+            }
+        </script>
+    </body>
+</html>

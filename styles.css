@@ -1,0 +1,50 @@
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+  color: #000; /* changed to black */
+  background: #f9f9fb;
+}
+
+h1, h2 {
+  color: #2c3e50;
+}
+
+ul.topics {
+  list-style: disc;
+  padding-left: 1.25rem;
+  margin-bottom: 20px;
+}
+
+ul.topics li {
+  margin: 6px 0;
+  line-height: 1.4;
+}
+
+/* Table basic styling */
+table.schedule {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 16px;
+  background: #fff;
+}
+
+table.schedule th,
+table.schedule td {
+  border: 1px solid #000;
+  padding: 8px 10px;
+  text-align: left;
+  color: #000; /* table body text in black */
+}
+
+table.schedule thead th {
+  background: #0044ff; /* keep blue header background */
+  color: #fff;         /* header text in white */
+  font-weight: 600;
+}
+
+table.schedule tbody tr:nth-child(even) {
+  background: #fbfdff;
+}

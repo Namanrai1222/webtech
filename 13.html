@@ -1,0 +1,98 @@
+<html>
+    <script>
+       
+let x = 10;
+console.log(`Initial value of x: ${x}`);
+
+console.log("--- Arithmetic Operators ---");
+
+
+x += 5;
+console.log(`After x += 5: ${x}`); 
+
+
+x -= 3;
+console.log(`After x -= 3: ${x}`); 
+
+x *= 2; 
+console.log(`After x *= 2: ${x}`); 
+
+
+x /= 4; 
+console.log(`After x /= 4: ${x}`); 
+
+
+x %= 4;
+console.log(`After x %= 4: ${x}`); 
+
+
+x = 2; 
+x **= 3; 
+console.log(`After x **= 3: ${x}`);
+
+
+console.log("--- Bitwise Operators ---");
+
+let y = 5; // Binary: 0101
+console.log(`\nInitial value of y: ${y}`);
+
+
+y &= 3; 
+
+console.log(`After y &= 3: ${y}`); // Output: 1
+
+y = 5;  
+y |= 2;
+
+console.log(`After y |= 2: ${y}`); // Output: 7
+
+
+y = 5;
+y ^= 3;
+
+console.log(`After y ^= 3: ${y}`); // Output: 6
+
+
+y = 5; 
+y <<= 1; 
+
+console.log(`After y <<= 1: ${y}`); // Output: 10
+
+
+y = 5; 
+y >>= 1; 
+
+console.log(`After y >>= 1: ${y}`); // Output: 2
+
+
+y = -5; 
+y >>>= 1;
+
+console.log(`After y >>>= 1 (with y initially -5): ${y}`); // Output: 2147483645 (depends on architecture, commonly 32-bit int)
+
+
+console.log("--- Logical Operators (Newer in JS) ---");
+
+let a = null;
+let b = 10;
+
+
+a ||= b; 
+console.log(`\nAfter a ||= b (a was null): ${a}`); // Output: 10
+
+
+let c = 5;
+c &&= b;
+console.log(`After c &&= b (c was 5): ${c}`); // Output: 10
+
+
+let d = 0;
+d ??= b; 
+console.log(`After d ??= b (d was 0): ${d}`); // Output: 0
+
+let e = undefined;
+e ??= b; 
+console.log(`After e ??= b (e was undefined): ${e}`); // Output: 10
+
+    </script>
+</html>

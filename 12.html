@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+function Employee(id, name, salary) {
+  this.id = id;
+  this.name = name;
+  this.salary = salary;
+
+  this.display = function () {
+    document.write("ID: " + this.id + "<br>");
+    document.write("Name: " + this.name + "<br>");
+    document.write("Salary: " + this.salary + "<br>");
+  };
+}
+
+// Creating instances
+const emp1 = new Employee(101, "Rohit", 30000);
+const emp2 = new Employee(102, "Neha", 35000);
+
+emp1.display();
+document.write("<br>");
+emp2.display();
+</script>
+
+</body>
+</html>

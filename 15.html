@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Spread Operator Examples</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .output {
+            background-color: white;
+            border: 2px solid #4CAF50;
+            border-radius: 5px;
+            padding: 20px;
+            margin: 20px 0;
+        }
+        .example {
+            margin-bottom: 15px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-left: 4px solid #4CAF50;
+        }
+        .example h3 {
+            margin-top: 0;
+            color: #4CAF50;
+        }
+        pre {
+            background-color: #282c34;
+            color: #abb2bf;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+    <h1>JavaScript Spread Operator (...) Examples</h1>
+    <div class="output" id="output"></div>
+
+    <script>
+        let output = '';
+
+        // 1. Copying an array
+        output += '<div class="example"><h3>1. Copying an Array</h3>';
+        const fruits = ['apple', 'banana', 'orange'];
+        const moreFruits = [...fruits, 'grape', 'mango'];
+        output += `<pre>const fruits = ${JSON.stringify(fruits)};\nconst moreFruits = [...fruits, 'grape', 'mango'];\nResult: ${JSON.stringify(moreFruits)}</pre></div>`;
+
+        // 2. Merging arrays
+        output += '<div class="example"><h3>2. Merging Arrays</h3>';
+        const arr1 = [1, 2, 3];
+        const arr2 = [4, 5, 6];
+        const merged = [...arr1, ...arr2];
+        output += `<pre>const arr1 = ${JSON.stringify(arr1)};\nconst arr2 = ${JSON.stringify(arr2)};\nconst merged = [...arr1, ...arr2];\nResult: ${JSON.stringify(merged)}</pre></div>`;
+
+        // 3. Copying an object
+        output += '<div class="example"><h3>3. Copying an Object</h3>';
+        const person = { name: 'John', age: 30 };
+        const personCopy = { ...person };
+        output += `<pre>const person = ${JSON.stringify(person)};\nconst personCopy = {...person};\nResult: ${JSON.stringify(personCopy)}</pre></div>`;
+
+        // 4. Merging objects
+        output += '<div class="example"><h3>4. Merging Objects</h3>';
+        const obj1 = { a: 1, b: 2 };
+        const obj2 = { c: 3, d: 4 };
+        const mergedObj = { ...obj1, ...obj2 };
+        output += `<pre>const obj1 = ${JSON.stringify(obj1)};\nconst obj2 = ${JSON.stringify(obj2)};\nconst mergedObj = {...obj1, ...obj2};\nResult: ${JSON.stringify(mergedObj)}</pre></div>`;
+
+        // 5. Function arguments
+        output += '<div class="example"><h3>5. Spreading into Function Arguments</h3>';
+        function sum(x, y, z) {
+            return x + y + z;
+        }
+        const numbers = [1, 2, 3];
+        const result = sum(...numbers);
+        output += `<pre>function sum(x, y, z) { return x + y + z; }\nconst numbers = ${JSON.stringify(numbers)};\nsum(...numbers)\nResult: ${result}</pre></div>`;
+
+        // 6. Adding properties to objects
+        output += '<div class="example"><h3>6. Adding Properties to Objects</h3>';
+        const user = { name: 'Alice' };
+        const updatedUser = { ...user, age: 25, city: 'New York' };
+        output += `<pre>const user = ${JSON.stringify(user)};\nconst updatedUser = {...user, age: 25, city: 'New York'};\nResult: ${JSON.stringify(updatedUser)}</pre></div>`;
+
+        // Display output
+        document.getElementById('output').innerHTML = output;
+    </script>
+</body>
+</html>

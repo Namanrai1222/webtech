@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS String Styling - Complete Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .section {
+            margin-bottom: 50px;
+            border-left: 5px solid #667eea;
+            padding-left: 20px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+            text-decoration: underline;
+            text-decoration-style: double;
+        }
+
+        /* 1. Font Styles */
+        .font-normal {
+            font-style: normal;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .font-italic {
+            font-style: italic;
+            font-size: 18px;
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        .font-oblique {
+            font-style: oblique;
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        /* 2. Font Weights */
+        .weight-light {
+            font-weight: 300;
+            font-size: 18px;
+            color: #999;
+            margin-bottom: 10px;
+        }
+
+        .weight-normal {
+            font-weight: 400;
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .weight-bold {
+            font-weight: 700;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .weight-bolder {
+            font-weight: 900;
+            font-size: 18px;
+            color: #000;
+            margin-bottom: 10px;
+        }
+
+        /* 3. Text Transform */
+        .text-uppercase {
+            text-transform: uppercase;
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .text-lowercase {
+            text-transform: lowercase;
+            color: #764ba2;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .text-capitalize {
+            text-transform: capitalize;
+            color: #e74c3c;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* 4. Text Decoration */
+        .decoration-underline {
+            text-decoration: underline;
+            color: #3498db;
+            margin-bottom: 10px;
+            text-decoration-color: #3498db;
+            text-decoration-thickness: 3px;
+            text-underline-offset: 5px;
+        }
+
+        .decoration-overline {
+            text-decoration: overline;
+            color: #2ecc71;
+            margin-bottom: 10px;
+            text-decoration-thickness: 3px;
+        }
+
+        .decoration-linethrough {
+            text-decoration: line-through;
+            color: #e74c3c;
+            margin-bottom: 10px;
+            text-decoration-thickness: 3px;
+        }
+
+        .decoration-blink {
+            animation: blink 1s infinite;
+            color: #f39c12;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        @keyframes blink {
+            0%, 50% { opacity: 1; }
+            51%, 100% { opacity: 0; }
+        }
+
+        /* 5. Text Shadow */
+        .shadow-simple {
+            text-shadow: 2px 2px 4px #999;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .shadow-colored {
+            text-shadow: 3px 3px 0px #667eea;
+            font-size: 18px;
+            color: #fff;
+            background: #667eea;
+            padding: 5px 10px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        .shadow-multiple {
+            text-shadow: 
+                2px 2px 4px #667eea,
+                -2px -2px 4px #764ba2,
+                4px 4px 8px #e74c3c;
+            font-size: 18px;
+            color: #fff;
+            margin-bottom: 10px;
+        }
+
+        .shadow-glow {
+            text-shadow: 0 0 10px #667eea, 0 0 20px #764ba2;
+            color: #667eea;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* 6. Letter Spacing */
+        .letter-spacing-normal {
+            letter-spacing: normal;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .letter-spacing-wide {
+            letter-spacing: 5px;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .letter-spacing-wider {
+            letter-spacing: 10px;
+            color: #764ba2;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        /* 7. Line Height */
+        .line-height-normal {
+            line-height: 1;
+            background: #f0f0f0;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .line-height-loose {
+            line-height: 2;
+            background: #f0f0f0;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .line-height-relaxed {
+            line-height: 1.8;
+            background: #f0f0f0;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        /* 8. Word Spacing */
+        .word-spacing-normal {
+            word-spacing: normal;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .word-spacing-wide {
+            word-spacing: 10px;
+            color: #e74c3c;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        /* 9. Text Alignment */
+        .text-align-left {
+            text-align: left;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .text-align-center {
+            text-align: center;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .text-align-right {
+            text-align: right;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .text-align-justify {
+            text-align: justify;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        /* 10. Text Indent */
+        .text-indent {
+            text-indent: 50px;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        /* 11. White Space */
+        .white-space-normal {
+            white-space: normal;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .white-space-nowrap {
+            white-space: nowrap;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .white-space-pre {
+            white-space: pre;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+            font-family: monospace;
+        }
+
+        /* 12. Text Overflow */
+        .text-overflow-clip {
+            width: 250px;
+            overflow: hidden;
+            text-overflow: clip;
+            white-space: nowrap;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .text-overflow-ellipsis {
+            width: 250px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        /* 13. Word Break */
+        .word-break-normal {
+            width: 200px;
+            word-break: normal;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .word-break-break-all {
+            width: 200px;
+            word-break: break-all;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        /* 14. Color & Background */
+        .text-color-primary {
+            color: #667eea;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .text-color-secondary {
+            color: #764ba2;
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .text-with-background {
+            color: white;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* 15. Text Transform Effects */
+        .text-skew {
+            transform: skew(-10deg);
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .text-rotate {
+            transform: rotate(-5deg);
+            color: #764ba2;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        .text-scale {
+            transform: scale(1.2);
+            color: #e74c3c;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        /* 16. Gradient Text */
+        .gradient-text {
+            background: linear-gradient(135deg, #667eea, #764ba2, #e74c3c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* 17. Striped Text */
+        .striped-text {
+            background: repeating-linear-gradient(
+                45deg,
+                #667eea,
+                #667eea 10px,
+                #764ba2 10px,
+                #764ba2 20px
+            );
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* 18. Hover Effects */
+        .hover-effect {
+            color: #667eea;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        .hover-effect:hover {
+            color: #764ba2;
+            transform: scale(1.1);
+            text-shadow: 0 0 10px #667eea;
+        }
+
+        /* 19. Animation */
+        .animated-text {
+            animation: float 3s ease-in-out infinite;
+            color: #667eea;
+            font-weight: bold;
+            margin-bottom: 10px;
+            display: inline-block;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .typed-text {
+            animation: typing 3.5s steps(40, end), blink-cursor 0.75s step-end infinite;
+            white-space: nowrap;
+            overflow: hidden;
+            border-right: 3px solid #667eea;
+            color: #333;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        @keyframes blink-cursor {
+            from, to { border-color: #667eea; }
+            50% { border-color: transparent; }
+        }
+
+        /* 20. Vertical Alignment */
+        .vertical-top {
+            vertical-align: top;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .vertical-middle {
+            vertical-align: middle;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        /* 21. Direction & Writing Mode */
+        .text-direction-ltr {
+            direction: ltr;
+            text-align: left;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        .text-direction-rtl {
+            direction: rtl;
+            text-align: right;
+            background: #ecf0f1;
+            padding: 10px;
+            margin-bottom: 10px;
+            border-radius: 5px;
+        }
+
+        /* 22. Font Variants */
+        .font-variant-small-caps {
+            font-variant: small-caps;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        /* 23. Text Underline Position */
+        .underline-under {
+            text-decoration: underline;
+            text-decoration-line: underline;
+            text-underline-offset: 8px;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+
+        .underline-wavy {
+            text-decoration: underline wavy #e74c3c;
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        /* Code styling */
+        code {
+            background: #f5f5f5;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #e74c3c;
+        }
+
+        .example {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+            border-left: 4px solid #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>CSS String Styling - Complete Guide</h1>
+
+        <!-- 1. Font Styles -->
+        <div class="section">
+            <h2>1. Font Styles</h2>
+            <p class="font-normal">This is normal font style</p>
+            <p class="font-italic">This is italic font style</p>
+            <p class="font-oblique">This is oblique font style</p>
+            <div class="example"><code>font-style: normal | italic | oblique;</code></div>
+        </div>
+
+        <!-- 2. Font Weights -->
+        <div class="section">
+            <h2>2. Font Weights</h2>
+            <p class="weight-light">This is light weight (300)</p>
+            <p class="weight-normal">This is normal weight (400)</p>
+            <p class="weight-bold">This is bold weight (700)</p>
+            <p class="weight-bolder">This is bolder weight (900)</p>
+            <div class="example"><code>font-weight: 300 | 400 | 700 | 900;</code></div>
+        </div>
+
+        <!-- 3. Text Transform -->
+        <div class="section">
+            <h2>3. Text Transform</h2>
+            <p class="text-uppercase">this text is uppercase</p>
+            <p class="text-lowercase">THIS TEXT IS LOWERCASE</p>
+            <p class="text-capitalize">this text is capitalized</p>
+            <div class="example"><code>text-transform: uppercase | lowercase | capitalize;</code></div>
+        </div>
+
+        <!-- 4. Text Decoration -->
+        <div class="section">
+            <h2>4. Text Decoration</h2>
+            <p class="decoration-underline">This text has underline decoration</p>
+            <p class="decoration-overline">This text has overline decoration</p>
+            <p class="decoration-linethrough">This text has line-through decoration</p>
+            <p class="decoration-blink">This text is blinking</p>
+            <div class="example"><code>text-decoration: underline | overline | line-through;</code></div>
+        </div>
+
+        <!-- 5. Text Shadow -->
+        <div class="section">
+            <h2>5. Text Shadow</h2>
+            <p class="shadow-simple">Simple text shadow effect</p>
+            <p class="shadow-colored">Colored text shadow</p>
+            <p class="shadow-multiple">Multiple shadows effect</p>
+            <p class="shadow-glow">Glowing text effect</p>
+            <div class="example"><code>text-shadow: offset-x offset-y blur-radius color;</code></div>
+        </div>
+
+        <!-- 6. Letter Spacing -->
+        <div class="section">
+            <h2>6. Letter Spacing</h2>
+            <p class="letter-spacing-normal">Normal letter spacing</p>
+            <p class="letter-spacing-wide">Wide letter spacing with 5px</p>
+            <p class="letter-spacing-wider">Wider letter spacing with 10px</p>
+            <div class="example"><code>letter-spacing: 5px | 10px;</code></div>
+        </div>
+
+        <!-- 7. Line Height -->
+        <div class="section">
+            <h2>7. Line Height</h2>
+            <p class="line-height-normal">This is line-height: 1. This is line-height: 1. Single line space.</p>
+            <p class="line-height-loose">This is line-height: 2. This is line-height: 2. Double line space.</p>
+            <p class="line-height-relaxed">This is line-height: 1.8. This is line-height: 1.8. Relaxed spacing.</p>
+            <div class="example"><code>line-height: 1 | 1.8 | 2;</code></div>
+        </div>
+
+        <!-- 8. Word Spacing -->
+        <div class="section">
+            <h2>8. Word Spacing</h2>
+            <p class="word-spacing-normal">Normal word spacing between words here</p>
+            <p class="word-spacing-wide">Wide word spacing between words here</p>
+            <div class="example"><code>word-spacing: 10px;</code></div>
+        </div>
+
+        <!-- 9. Text Alignment -->
+        <div class="section">
+            <h2>9. Text Alignment</h2>
+            <p class="text-align-left">This text is aligned to the left</p>
+            <p class="text-align-center">This text is aligned to the center</p>
+            <p class="text-align-right">This text is aligned to the right</p>
+            <p class="text-align-justify">This text is justified. The text is spread evenly across the entire width of the container. This is useful for creating a professional appearance.</p>
+            <div class="example"><code>text-align: left | center | right | justify;</code></div>
+        </div>
+
+        <!-- 10. Text Indent -->
+        <div class="section">
+            <h2>10. Text Indent</h2>
+            <p class="text-indent">This paragraph has a 50px indent at the beginning. Text indent is commonly used in print layouts.</p>
+            <div class="example"><code>text-indent: 50px;</code></div>
+        </div>
+
+        <!-- 11. White Space -->
+        <div class="section">
+            <h2>11. White Space</h2>
+            <p class="white-space-normal">This   text   has   multiple   spaces   that   are   preserved   normally</p>
+            <p class="white-space-nowrap">This text does not wrap and stays on one line no matter how long it is</p>
+            <pre class="white-space-pre">This text preserves spaces and
+                            line breaks as written</pre>
+            <div class="example"><code>white-space: normal | nowrap | pre;</code></div>
+        </div>
+
+        <!-- 12. Text Overflow -->
+        <div class="section">
+            <h2>12. Text Overflow</h2>
+            <p class="text-overflow-clip">This text will be clipped if it overflows the container</p>
+            <p class="text-overflow-ellipsis">This text will show ellipsis if it overflows the container</p>
+            <div class="example"><code>text-overflow: clip | ellipsis;</code></div>
+        </div>
+
+        <!-- 13. Word Break -->
+        <div class="section">
+            <h2>13. Word Break</h2>
+            <p class="word-break-normal">ThisIsAVeryLongWordThatWillNotBreakNormally</p>
+            <p class="word-break-break-all">ThisIsAVeryLongWordThatWillBreakAtAnyPoint</p>
+            <div class="example"><code>word-break: normal | break-all;</code></div>
+        </div>
+
+        <!-- 14. Color & Background -->
+        <div class="section">
+            <h2>14. Color & Background</h2>
+            <p class="text-color-primary">Primary colored text</p>
+            <p class="text-color-secondary">Secondary colored text</p>
+            <p class="text-with-background">Text with gradient background</p>
+            <div class="example"><code>color: #667eea; background: linear-gradient(...);</code></div>
+        </div>
+
+        <!-- 15. Text Transform Effects -->
+        <div class="section">
+            <h2>15. Text Transform Effects</h2>
+            <p class="text-skew">Skewed text effect</p>
+            <p class="text-rotate">Rotated text</p>
+            <p class="text-scale">Scaled text</p>
+            <div class="example"><code>transform: skew() | rotate() | scale();</code></div>
+        </div>
+
+        <!-- 16. Gradient Text -->
+        <div class="section">
+            <h2>16. Gradient Text</h2>
+            <p class="gradient-text">Gradient colored text effect</p>
+            <div class="example"><code>background: linear-gradient(...); -webkit-background-clip: text;</code></div>
+        </div>
+
+        <!-- 17. Striped Text -->
+        <div class="section">
+            <h2>17. Striped Text</h2>
+            <p class="striped-text">Striped pattern text</p>
+            <div class="example"><code>background: repeating-linear-gradient(...); background-clip: text;</code></div>
+        </div>
+
+        <!-- 18. Hover Effects -->
+        <div class="section">
+            <h2>18. Hover Effects</h2>
+            <p class="hover-effect">Hover over this text to see the effect!</p>
+            <div class="example"><code>transition: all 0.3s ease; :hover { transform: scale(); }</code></div>
+        </div>
+
+        <!-- 19. Animations -->
+        <div class="section">
+            <h2>19. Animations</h2>
+            <p class="animated-text">Floating text animation</p>
+            <p class="typed-text">Typing animation effect</p>
+            <div class="example"><code>animation: float 3s ease-in-out infinite;</code></div>
+        </div>
+
+        <!-- 20. Text Decoration Advanced -->
+        <div class="section">
+            <h2>20. Advanced Text Decoration</h2>
+            <p class="underline-under">Underline with offset</p>
+            <p class="underline-wavy">Wavy underline decoration</p>
+            <div class="example"><code>text-decoration: underline wavy; text-underline-offset: 8px;</code></div>
+        </div>
+
+        <!-- 21. Font Variant -->
+        <div class="section">
+            <h2>21. Font Variant (Small Caps)</h2>
+            <p class="font-variant-small-caps">This text uses small-caps variant</p>
+            <div class="example"><code>font-variant: small-caps;</code></div>
+        </div>
+
+        <!-- 22. Text Direction -->
+        <div class="section">
+            <h2>22. Text Direction</h2>
+            <p class="text-direction-ltr">Left to right direction (LTR)</p>
+            <p class="text-direction-rtl">Right to left direction (RTL)</p>
+            <div class="example"><code>direction: ltr | rtl;</code></div>
+        </div>
+
+    </div>
+</body>
+</html>

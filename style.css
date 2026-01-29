@@ -1,0 +1,97 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #333;
+}
+
+.notebook {
+  position: relative;
+  width: 420px;
+  height: 600px;
+  background: linear-gradient(180deg, #0fa3b1, #4fbdbf);
+  border: 12px solid #fff;
+  overflow: hidden;
+}
+
+/* Brand */
+.brand {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: black;
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* Color splashes */
+.splash {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  opacity: 0.85;
+  transform: rotate(-20deg);
+}
+
+.orange {
+  background: #f05a28;
+  top: 140px;
+  left: -60px;
+}
+
+.yellow {
+  background: #f7c948;
+  top: 170px;
+  right: -70px;
+}
+
+.green {
+  background: #3cb371;
+  top: 260px;
+  right: -30px;
+}
+
+/* Artist SVG */
+.artist {
+  position: absolute;
+  top: 150px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 260px;
+}
+
+/* Title */
+.title {
+  position: absolute;
+  bottom: 80px;
+  width: 100%;
+  text-align: center;
+  color: #000;
+}
+
+.title h1 {
+  margin: 0;
+  letter-spacing: 4px;
+}
+
+.title p {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+/* Footer */
+.footer {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  font-weight: bold;
+}

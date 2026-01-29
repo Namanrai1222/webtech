@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+  color: #333;
+  background: #f9f9fb;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+table.course-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+table.course-table th,
+table.course-table td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+
+table.course-table thead th {
+  background: #2c3e50;
+  color: #fff;
+  font-weight: 600;
+}
+
+table.course-table tbody td:nth-child(odd) {
+  background: #e3f2fd;
+  color: #000;
+}
+table.course-table tbody td:nth-child(even) {
+  background: #e8f5e9;
+  color: #000;
+}
+table.course-table tbody tr:hover {
+  background-color: #fff9e6;
+}
